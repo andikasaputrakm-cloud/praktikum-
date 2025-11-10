@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Pribadi - Praktikum HTML</title>
+</head>
+<body>
+    <!-- Judul Halaman -->
+    <h1>I Komang Andika Surya Saputra</h1>
+
+    <!-- Gambar Profil -->
+    <img src="foto profil.jpg" alt="Foto Profil Mahasiswa" width="200">
+
+    <!-- Deskripsi Singkat -->
+    <h2>Tentang Saya</h2>
+    <p>Hai! Saya adalah mahasiswa Ilmu Komputer yang tertarik dalam bidang pengembangan web. 
+       Saya ingin mempelajari HTML agar saya mengerti cara membuat web dan bagaimana cara kerjanya.</p>
+
+    <!-- Media Sosial -->
+    <h2>Media Sosial</h2>
+    <p>Temukan saya di platform berikut:</p>
+    <ul>
+        <li><a href="https://instagram.com/andikasaputrakomang" target="_blank">Instagram</a></li>
+        <li><a href="https://tiktok.com/blkk" target="_blank">tiktok</a></li>
+    </ul>
+
+    <!-- Hobi -->
+    <h2>Hobi</h2>
+    <ul>
+        <li>bermain futsal</li>
+        <li>sepak bola</li>
+        <li>workout</li>
+    </ul>
+
+    <!-- Tabel Pendidikan -->
+    <h2>Riwayat Pendidikan</h2>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <tr>
+            <th>Jenjang</th>
+            <th>Nama Institusi</th>
+            
+        </tr>
+        <tr>
+            <td>SD</td>
+            <td>SD Negeri 12 sesetan</td>
+        </tr>
+        <tr>
+            <td>SMP</td>
+            <td>SMP Negeri 6 denpasar</td>
+        </tr>
+        <tr>
+            <td>SMA</td>
+            <td>SMA Negeri 5 denpasar</td>
+            
+        </tr>
+        <tr>
+            <td>Kuliah</td>
+            <td>Universitas Pendidikan Nasional</td>
+        </tr>
+    </table>
+
+    <!-- Formulir Kontak -->
+    <h2>Hubungi Saya</h2>
+    <form action="submit_form.php" method="post">
+        <label for="name">Nama Lengkap:</label><br>
+        <input type="text" id="name" name="fullname" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="emailaddr" required><br><br>
+
+        <label for="message">Pesan:</label><br>
+        <textarea id="message" name="usermessage" rows="4" required></textarea><br><br>
+
+        <button type="submit">Kirim</button>
+    </form>
+</body>
+</html>
